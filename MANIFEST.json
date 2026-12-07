@@ -1,0 +1,405 @@
+{
+  "bundle_name": "antigravity-codex-bridge-kit",
+  "build_date": "2026-12-07",
+  "bridge_version": "0.1.0",
+  "sop_plugin_version": "1.1.0",
+  "bridge_skills": [
+    "antigravity-bridge",
+    "codex-bridge"
+  ],
+  "sop_skills": [
+    "external-agent-collaboration",
+    "karpathy-guidelines",
+    "long-running-runbook",
+    "sop-accept",
+    "sop-coord",
+    "sop-debug",
+    "sop-dev",
+    "sop-git",
+    "sop-main",
+    "sop-plan",
+    "sop-review",
+    "sop-rules",
+    "sop-sync",
+    "ub-mode"
+  ],
+  "file_count": 94,
+  "files": {
+    "bridge/LICENSE": {
+      "sha256": "3ef5b90ffec1c2b885fb6ae599958a9e629ef2d94babf7b07aaf068d6c7bf460",
+      "size": 1094
+    },
+    "bridge/README.en.md": {
+      "sha256": "8e2cf5002e2c3d0d499ef2c582062ef69f34b0eaec08b9a94b224c78448a6504",
+      "size": 3228
+    },
+    "bridge/README.md": {
+      "sha256": "5b72ddb7c78cc1734daab9a8e6793c3058eda64d0cabd6e7bf469c4ba558b894",
+      "size": 11968
+    },
+    "bridge/agents/bridge-readonly.md": {
+      "sha256": "d8657507c019f9e537406fcac8eb091a4cb4f11b6b4db22dd4f25983bd50c222",
+      "size": 420
+    },
+    "bridge/bin/bridge-agentapi": {
+      "sha256": "e58bf1f31b8576b6d76481fa857acc7b5f0fdd7e1ea2c17a2120a02a4479636c",
+      "size": 176
+    },
+    "bridge/docs/ARCHITECTURE.md": {
+      "sha256": "a5b523b582cfe9c3884a95ccd3c554ddbd4ac0ea58ee93eda7e861dd9fdaae92",
+      "size": 5678
+    },
+    "bridge/docs/MAINTENANCE.md": {
+      "sha256": "ba9143986b455723bce15c8acd715ba7b1346ada486e1495c34bb9ccb4968ec1",
+      "size": 2253
+    },
+    "bridge/install.sh": {
+      "sha256": "813f9cd37e180ebfdeed8486766cd575b43763b927d9436908e0a5dd7dad9b76",
+      "size": 567
+    },
+    "bridge/pyproject.toml": {
+      "sha256": "cc89cc27e40f36a96a0ed1df600c5716133970cf2a960c5636c3eb52068ef034",
+      "size": 1069
+    },
+    "bridge/skills/antigravity-bridge/SKILL.md": {
+      "sha256": "04368bd6364aefcadec15c8e8dedbeb6e1e65db717845e555931cebb5d882764",
+      "size": 5920
+    },
+    "bridge/skills/codex-bridge/SKILL.md": {
+      "sha256": "651b116802963c6d96105b0814271d53113c78cf14fc9494bf9d620de3582ef2",
+      "size": 5749
+    },
+    "bridge/src/agent_bridge/__init__.py": {
+      "sha256": "19fa46da97fa9e6d9b1c5e32b7c413ed5a6863240285e8df35500218a5e2ff5c",
+      "size": 146
+    },
+    "bridge/src/agent_bridge/__main__.py": {
+      "sha256": "cd3b64c2385b84233488f36a77960f6065752e2ea2eabe89ee1c1ff3c43cdc0d",
+      "size": 5825
+    },
+    "bridge/src/agent_bridge/adapters/__init__.py": {
+      "sha256": "4dbcf979034f3949dbe2fa2e2e6ff6f84f204334011b848a5407de30e4513e73",
+      "size": 270
+    },
+    "bridge/src/agent_bridge/adapters/antigravity.py": {
+      "sha256": "22c093a52110b9875a96449a396c8e702b001af8e1bd07f99591e8f50fb519a8",
+      "size": 58712
+    },
+    "bridge/src/agent_bridge/adapters/base.py": {
+      "sha256": "30587114e63bc2eebc77cd40c4ea4062365d8aa8dcc819e3fe2b7d541f53fcd1",
+      "size": 3153
+    },
+    "bridge/src/agent_bridge/adapters/codex.py": {
+      "sha256": "77aaead9729522c046d7d59581b14b1843f327a020641b705ce657749e590245",
+      "size": 74454
+    },
+    "bridge/src/agent_bridge/antigravity_sidecar.py": {
+      "sha256": "c9d9477edaa5400c1bb51f635aa0f0ad42e8e502ce18b3efd4122d1e4f988a41",
+      "size": 6960
+    },
+    "bridge/src/agent_bridge/config.py": {
+      "sha256": "1e267f754b6c2df0dd194a8ef43d6f8dbfa2bd8d4e56deafcc12b581e6fb0ced",
+      "size": 13105
+    },
+    "bridge/src/agent_bridge/hooks.py": {
+      "sha256": "f02b8b03991572488fcc78fff9cb987d54b8045a8441c61f4d642aa13dc0086d",
+      "size": 4246
+    },
+    "bridge/src/agent_bridge/installer.py": {
+      "sha256": "5f4965c9386abf9cff2c3051b3644c8a7ad5801ad9a5169bcecd9777ca615df3",
+      "size": 18457
+    },
+    "bridge/src/agent_bridge/mcp_server.py": {
+      "sha256": "28fe6cffd6521a309a3745423b4a5b8ebb34aa4ad41a9063619327c0ba1a4e03",
+      "size": 6816
+    },
+    "bridge/src/agent_bridge/store.py": {
+      "sha256": "fa88e2f5295f50da716fbfa7bfe95bbdd6ff99d9d8f3d53014c74e5a409ed871",
+      "size": 23854
+    },
+    "bridge/src/agent_bridge/tools.py": {
+      "sha256": "70d0c90f0492a36715a81b2d54a5d9481db162f925417691c3a4b958efa61600",
+      "size": 40891
+    },
+    "bridge/tests/test_antigravity_adapter.py": {
+      "sha256": "8d1b334f08ecec7ec02c99bc88f0ceb45390134122d6dff5c726f5f6e6cfd28b",
+      "size": 12296
+    },
+    "bridge/tests/test_codex_adapter.py": {
+      "sha256": "429c8b277e82e01944b89b9dfbb0185c24781f0d3efaadbc2d67d02a34d67dd9",
+      "size": 22661
+    },
+    "bridge/tests/test_config_and_store.py": {
+      "sha256": "1c00ac9da7d4f0ce167c79387de37fc423809fb894783158b8562cc0520f00ee",
+      "size": 6499
+    },
+    "bridge/tests/test_hooks.py": {
+      "sha256": "72c27fcacfb667ae0968b0899e9a84fe3067e8e9c4db7f13af631433e9cffa61",
+      "size": 6151
+    },
+    "bridge/tests/test_installer.py": {
+      "sha256": "9ef966d9f699343c07b0cfd1546a8d1f177190f191b8e7ef859899cc2d3fc7e0",
+      "size": 4256
+    },
+    "bridge/tests/test_mcp_server.py": {
+      "sha256": "be042c5d3152c954be54133edd3e32e7164f3925993c893f2f33006f4b563fcd",
+      "size": 5020
+    },
+    "bridge/uninstall.sh": {
+      "sha256": "c0e9e575dbaddb829a532e79e2bb66d25718868611e739dc636a4f1f3833c277",
+      "size": 340
+    },
+    "sop-engineering/plugin.json": {
+      "sha256": "848935d29d1c918c8f0754755171a7480da9c88b46f31d1efd70153cbe5d85f3",
+      "size": 425
+    },
+    "sop-engineering/skills/external-agent-collaboration/SKILL.md": {
+      "sha256": "7bb0a8369c1e5770c421653e67324ecde36187a77d3edc34985c99404360d837",
+      "size": 7134
+    },
+    "sop-engineering/skills/external-agent-collaboration/agents/openai.yaml": {
+      "sha256": "0d80982ac3a684e15c3a8e001aefa327b4b41e60d442b896389abd08df2a06c3",
+      "size": 209
+    },
+    "sop-engineering/skills/external-agent-collaboration/assets/task-and-report.md": {
+      "sha256": "13ad4f1cfc911dd176ca2e57e0abb4ad3163a56704136796e90fa3b98ae23889",
+      "size": 1402
+    },
+    "sop-engineering/skills/external-agent-collaboration/assets/worker-event-report.md": {
+      "sha256": "4882148a3ebd9fb9c41ea5bade7f2fa89ad1e45ccc61f3b4bb3d9e2289d0850d",
+      "size": 1565
+    },
+    "sop-engineering/skills/external-agent-collaboration/references/desktop-host-adapter.md": {
+      "sha256": "bb9df737977f53c38f5c915896125b03a97acccb2526e414831bcf5651f3de31",
+      "size": 5535
+    },
+    "sop-engineering/skills/external-agent-collaboration/references/dsh-acpx.md": {
+      "sha256": "1a09fcb052e41543cb69ef6ed3ba11bd779fcb3c76e9f581d090b2996ab4aac5",
+      "size": 11931
+    },
+    "sop-engineering/skills/external-agent-collaboration/references/event-return-design.md": {
+      "sha256": "efb80e8fc81bd65622cfac6dd6fa72bdb174278a2f294ed49139c65c9d5f038d",
+      "size": 8405
+    },
+    "sop-engineering/skills/external-agent-collaboration/references/model-preferences.md": {
+      "sha256": "5bae147081e0e77e19320379cffd72aecf1028a69051ff0b53c93bfda0c833f3",
+      "size": 1178
+    },
+    "sop-engineering/skills/external-agent-collaboration/references/runtime-ownership.md": {
+      "sha256": "9de0aea02a894b0a8d5db2f03f88024d950f413f8f0be49f22b42877e83d801d",
+      "size": 4294
+    },
+    "sop-engineering/skills/external-agent-collaboration/references/workspace-and-skills.md": {
+      "sha256": "2faf1697c1bfd35e5ec6cccad3c5a01ad2034384b3272e2a7c1468a2389236c0",
+      "size": 6078
+    },
+    "sop-engineering/skills/karpathy-guidelines/SKILL.md": {
+      "sha256": "e11488fb5d1271e7791c4bfda1447b996933acc44202f713b225c55ef2d722be",
+      "size": 2727
+    },
+    "sop-engineering/skills/long-running-runbook/SKILL.md": {
+      "sha256": "01e959ba7db0840146033ffbeacadf5ff0506fa4f4e4a768a1b5caa125e82c18",
+      "size": 6951
+    },
+    "sop-engineering/skills/long-running-runbook/agents/openai.yaml": {
+      "sha256": "e2571894502a60c91f390d183b9d89a4ba0f98c3d1d12572f0e44bdda078cb8d",
+      "size": 258
+    },
+    "sop-engineering/skills/sop-accept/SKILL.md": {
+      "sha256": "c80aa0369442d66f4f7055f749d7046ddd166c7b00a6bc65b88c6a5c24306d86",
+      "size": 2127
+    },
+    "sop-engineering/skills/sop-accept/agents/openai.yaml": {
+      "sha256": "3a45057089f0d39a392a8a18a59ab0b2de65641802ad784d8c63d259928919e7",
+      "size": 246
+    },
+    "sop-engineering/skills/sop-coord/SKILL.md": {
+      "sha256": "cf5edc494716c31aabaa246353aa78ee0f83f8b5be8893108680bcd8cecfda1f",
+      "size": 4027
+    },
+    "sop-engineering/skills/sop-coord/agents/openai.yaml": {
+      "sha256": "5916b6c0898541844543e7e6b748bb672895b942e82e6d751ce7c51756c0bf5d",
+      "size": 236
+    },
+    "sop-engineering/skills/sop-debug/SKILL.md": {
+      "sha256": "ce696ce98c82fe6bf1a6fc504088fc0d10d8ea2f49f85c13c349f360dcf5e771",
+      "size": 1868
+    },
+    "sop-engineering/skills/sop-debug/agents/openai.yaml": {
+      "sha256": "ed5db7d69a694a9be8adf6bf9a3108e24750639db55188396e6798ee6795ab26",
+      "size": 269
+    },
+    "sop-engineering/skills/sop-dev/SKILL.md": {
+      "sha256": "9f5a626b92cc8b0d4b0a7c06bd2f83608113cc1f2f7cc4eb1546b8b25273ead5",
+      "size": 2604
+    },
+    "sop-engineering/skills/sop-dev/agents/openai.yaml": {
+      "sha256": "d10fa585c79e6b75927ba4c30763f32ab507c5bd0d3da1a0d8ff8324d68d4e75",
+      "size": 244
+    },
+    "sop-engineering/skills/sop-git/SKILL.md": {
+      "sha256": "e610e732d2de844072c373511143042349368335d352a8feb92547a8079cdd53",
+      "size": 2916
+    },
+    "sop-engineering/skills/sop-git/agents/openai.yaml": {
+      "sha256": "804c0d5bdb818e9f6378c921a2de35520138df77099568cffa54226249d1b064",
+      "size": 241
+    },
+    "sop-engineering/skills/sop-main/SKILL.md": {
+      "sha256": "70bb36180cfa5f1887e93afd0fe411172d1a78cd0f1536e8872b750ceac31b90",
+      "size": 4692
+    },
+    "sop-engineering/skills/sop-main/agents/openai.yaml": {
+      "sha256": "acbbc00b6da0b268028ff429247e3b4f1be6d395a8650adde8593c82a07a9d5d",
+      "size": 215
+    },
+    "sop-engineering/skills/sop-main/assets/acceptance-report.md": {
+      "sha256": "cac4ef0621fc87413fcb5c56406f79e6dfca917f92c72611a19e5282156e37c5",
+      "size": 931
+    },
+    "sop-engineering/skills/sop-main/assets/development-package.md": {
+      "sha256": "4efe89e2c41f06741f9e443172439eb3af78c9b522667e5cd562093e027981a5",
+      "size": 1593
+    },
+    "sop-engineering/skills/sop-main/assets/escalation.md": {
+      "sha256": "7a2a0d7bfe3db38709346feed617741087eff9a3cd36ece045e2cdcda9dacddc",
+      "size": 757
+    },
+    "sop-engineering/skills/sop-main/assets/implementation-report.md": {
+      "sha256": "6c9c7ab824b56b0581c185be9a2cb6ca067ea17b9ba8bb6d19a13b53d80c8626",
+      "size": 706
+    },
+    "sop-engineering/skills/sop-main/assets/project-profile.md": {
+      "sha256": "400c6e6de3cf9e693168e5fd092ed90096b2d8e4a36d8e9676e54906e70455bd",
+      "size": 1211
+    },
+    "sop-engineering/skills/sop-main/assets/review-handoff.md": {
+      "sha256": "bb85b8b8277bbb8b5079f73586110445b9ce1e39140c5f8ea4773b1b13027dd5",
+      "size": 1212
+    },
+    "sop-engineering/skills/sop-main/assets/review-result.md": {
+      "sha256": "abb9bdd0990684967c5dd2ecb6853c48e176da2fc3dbd4a3c2558f9a65498ca3",
+      "size": 1005
+    },
+    "sop-engineering/skills/sop-main/assets/working-state.md": {
+      "sha256": "fb16fb50f4c3eb0bbcc2ad61340218cbed65883d5be33e83129941a5c039eb14",
+      "size": 714
+    },
+    "sop-engineering/skills/sop-main/references/cross-mac-migration.md": {
+      "sha256": "70f49c0a43eb842210bf0bc2ac4410d5c556e74da120045860a99c6fa430889e",
+      "size": 3623
+    },
+    "sop-engineering/skills/sop-main/references/dsh-acpx.md": {
+      "sha256": "da1486d92263d2ba3fb8efb1b1664c0b5d7d768e9b1e3f4016aba21b00a99efe",
+      "size": 628
+    },
+    "sop-engineering/skills/sop-main/references/operating-contract.md": {
+      "sha256": "8dafe16c9d1d982860b01202656ede791205e9c7c2bf78a4d966bc9c7bea31b5",
+      "size": 11813
+    },
+    "sop-engineering/skills/sop-main/references/sop-rules.md": {
+      "sha256": "6a26586874c59338c21fb9d6888c2da6a8a821b1cab65fb7d0eeb8f61679b14a",
+      "size": 4175
+    },
+    "sop-engineering/skills/sop-main/references/sources.md": {
+      "sha256": "823bcabdc480f400f370338cf96912c44ba49c62b0462e9d9e26cc5a30e300de",
+      "size": 1606
+    },
+    "sop-engineering/skills/sop-main/references/upstream/karpathy/CLAUDE.original.md": {
+      "sha256": "694a2d721e41c385f3db492838c23299826df5ba9809e3b0721aac70021e196a",
+      "size": 2357
+    },
+    "sop-engineering/skills/sop-main/references/upstream/karpathy/README.original.md": {
+      "sha256": "daf314efb31894b86d68b67786c820bd8470bb2126e578ba9cd0e3e2667883f8",
+      "size": 6198
+    },
+    "sop-engineering/skills/sop-main/references/upstream/karpathy/local-SKILL.original.md": {
+      "sha256": "e11488fb5d1271e7791c4bfda1447b996933acc44202f713b225c55ef2d722be",
+      "size": 2727
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/LICENSE": {
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "size": 1070
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/brainstorming.original.md": {
+      "sha256": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
+      "size": 15190
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/requesting-code-review.original.md": {
+      "sha256": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+      "size": 2974
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/subagent-driven-development.original.md": {
+      "sha256": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
+      "size": 19740
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/systematic-debugging.original.md": {
+      "sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+      "size": 9530
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/verification-before-completion.original.md": {
+      "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+      "size": 3646
+    },
+    "sop-engineering/skills/sop-main/references/upstream/superpowers/writing-plans.original.md": {
+      "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
+      "size": 10335
+    },
+    "sop-engineering/skills/sop-main/references/upstream/ub-mode/LICENSE": {
+      "sha256": "cf496364b10d049ba2b04ac4c04f29ab1a34b54be96209cb32666fac9eba6bf3",
+      "size": 1073
+    },
+    "sop-engineering/skills/sop-main/references/upstream/ub-mode/SKILL.original.md": {
+      "sha256": "4120873db2e3681ea9b7de4d7105fc9d3406657c9ada91ce77b9b3c4962f3202",
+      "size": 3958
+    },
+    "sop-engineering/skills/sop-plan/SKILL.md": {
+      "sha256": "2bc4f3aa3cc9832162849b76f6e6fac697aae9437dc011ba753ece6bd6dbde9f",
+      "size": 2656
+    },
+    "sop-engineering/skills/sop-plan/agents/openai.yaml": {
+      "sha256": "07e1923a1e47aa514bccfb47d27d8b36060af51479480507170d706d7aa7cdd7",
+      "size": 262
+    },
+    "sop-engineering/skills/sop-review/SKILL.md": {
+      "sha256": "f41458c571aa57e8dd628c5463ad81eabe3578a82c53935d23e63435ed8ef984",
+      "size": 4780
+    },
+    "sop-engineering/skills/sop-review/agents/openai.yaml": {
+      "sha256": "6ecb4212a314977095c54ac32c2da4e96991467dbbf6d0345fbdef4a84fd297a",
+      "size": 224
+    },
+    "sop-engineering/skills/sop-rules/SKILL.md": {
+      "sha256": "6a995f4bd20caa26948730a79daec89cd30c12dac56129bfd5d1c514bccb8fbf",
+      "size": 980
+    },
+    "sop-engineering/skills/sop-rules/agents/openai.yaml": {
+      "sha256": "7811d47384eab1512ba9c5ba1dec341ca588f3e938c0eee58a7ace60015d695c",
+      "size": 246
+    },
+    "sop-engineering/skills/sop-sync/SKILL.md": {
+      "sha256": "9a84e8208506f4ea7df9bfc067295975556f34753c1da38ebac78af3a2337f64",
+      "size": 1553
+    },
+    "sop-engineering/skills/sop-sync/agents/openai.yaml": {
+      "sha256": "b2557dc1572a6f0a92ab26595ff7a8c3eee89ab13609383f82575920fd109dc5",
+      "size": 270
+    },
+    "sop-engineering/skills/ub-mode/LICENSE": {
+      "sha256": "cf496364b10d049ba2b04ac4c04f29ab1a34b54be96209cb32666fac9eba6bf3",
+      "size": 1073
+    },
+    "sop-engineering/skills/ub-mode/SKILL.md": {
+      "sha256": "c06a4867030d7c6c53cf5ffa3e393e184a2c2fc7eaaf1b6f9f68a26585d73cc7",
+      "size": 6225
+    },
+    "sop-engineering/skills/ub-mode/references/upstream-README.original.md": {
+      "sha256": "1c8e56902f538453bb79674193e632bb1076624bcde0a00516d97410a18a6bd9",
+      "size": 2195
+    },
+    "sop-engineering/skills/ub-mode/references/upstream-SKILL.original.md": {
+      "sha256": "4120873db2e3681ea9b7de4d7105fc9d3406657c9ada91ce77b9b3c4962f3202",
+      "size": 3958
+    }
+  }
+}

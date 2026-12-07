@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-rules · 工程原则"
+  short_description: "实施或审查需要引用 Karpathy Guidelines、ub-mode 与工程简化原则，并按当前项目约束解释时使用。"
+policy:
+  allow_implicit_invocation: false

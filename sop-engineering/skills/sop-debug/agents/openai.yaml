@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-debug · 根因调查与修复"
+  short_description: "出现缺陷、测试失败、异常行为、反复尝试或可疑验收规则时，定位原因并形成有界修复与回归时使用。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "DSH 外部协作"
+  short_description: "独立使用 DSH ACP 与 acpx 管理会话、模型思考选项和通信，不启用项目 SOP。"
+policy:
+  allow_implicit_invocation: true

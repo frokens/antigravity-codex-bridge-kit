@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-main · 项目协作总控"
+  short_description: "仅关键且必要、用户明确同意后启用项目 SOP，按阶段加载与协调。"
+policy:
+  allow_implicit_invocation: false

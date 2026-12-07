@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-dev · 开发包实施"
+  short_description: "执行者按已批准开发包实现、验证、提出 PR 并处理独立退修时使用；不重新裁定用户目标。"
+policy:
+  allow_implicit_invocation: false

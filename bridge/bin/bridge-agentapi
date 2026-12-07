@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+source_dir=$(CDPATH= cd -- "$(dirname -- "$0")/../src" && pwd)
+export PYTHONPATH="$source_dir"
+exec /usr/bin/python3 -m agent_bridge.antigravity_sidecar "$@"

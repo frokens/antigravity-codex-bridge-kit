@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-accept · 验收与证据"
+  short_description: "任务收口时需要对照原目标核差、检查证据并分别报告工程、实测效果和业务验收时使用。"
+policy:
+  allow_implicit_invocation: false

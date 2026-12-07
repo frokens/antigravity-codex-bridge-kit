@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-review · 独立 PR 审查"
+  short_description: "在独立 Codex 聊天中读规范与相关代码，核 PR 功能架构、退修及最终 head。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Long-Running Runbook"
+  short_description: "Run long jobs with logs and checkpoints."
+  default_prompt: "Use $long-running-runbook before launching or supervising this long-running job."
+
+policy:
+  allow_implicit_invocation: true

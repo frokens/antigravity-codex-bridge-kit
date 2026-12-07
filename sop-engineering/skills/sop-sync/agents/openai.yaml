@@ -1,0 +1,5 @@
+interface:
+  display_name: "sop-sync · 技能迁移与分发"
+  short_description: "需要规划或执行技能文本包分发、第二台 Mac 迁移和受选设置适配时使用；迁移范围以用户明确要求为准。"
+policy:
+  allow_implicit_invocation: false

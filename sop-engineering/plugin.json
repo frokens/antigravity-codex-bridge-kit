@@ -1,0 +1,6 @@
+{
+  "name": "codex-sop-engineering",
+  "displayName": "Codex SOP & Engineering Skills",
+  "version": "1.1.0",
+  "description": "Engineering collaboration SOP (sop-main/plan/coord/dev/review/accept/debug/git/rules/sync), ub-mode, karpathy-guidelines, external-agent-collaboration, and long-running-runbook adapted for flexible Antigravity + Codex collaboration (single-platform, diverse subagents, or layered controllers)."
+}
